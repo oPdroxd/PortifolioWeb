@@ -1,0 +1,58 @@
+@charset "UTF-8";
+
+body {
+    background-color: #333;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+}
+
+h1 {
+    text-align: center;
+    color: whitesmoke;
+}
+
+#profileImage {   
+    width: 150px;
+    height: auto;
+    border-radius: 50%;
+    border-style: solid;
+    border-color: greenyellow;
+    border-width: 4px;
+    opacity: 0.8;
+    text-align: left;
+}
+
+
+
+footer{
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: italic;
+    color: #fff;
+    position: fixed;
+    right: 350px;
+    bottom: 0;
+}
+
+.navbar-vertical {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  width: 200px;
+  background-color: #6db4ae94;
+  position: fixed;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+}
+
+.navbar-vertical li a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 15px 20px;
+}
+
+.navbar-vertical li a:hover {
+  background-color: #00ff00;
+  color: black;
+}
